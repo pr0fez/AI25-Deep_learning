@@ -2,7 +2,11 @@
 
 | Vecka |     Tisdag      |          Torsdag           |          Fredag (distans)          |
 | :---: | :-----------------------: | :-----------------------: | :-----------------------: |
-| 2 | - | <b>9:15-12</b> L6 Reinforcement Learning <b>13-15</b> Seminarium (visning av video)| <b>9:15-12</b> Handledning <b>13-15</b> Handledning |
-| 3 | <b>9:15-12</b> L7 LLMs <b>13-15</b> Handledning | <b>9:15-12</b> L8 Interpretability LLMs <b>13-15</b> Seminarium (diskussion om circuits) | <b>9:15-12</b> Handledning <b>13-15</b> Handledning |
-| 4 | <b>9:15-12</b> L9 Andra NN L10 GAN <b>13-15</b> Handledning| <b>9:15-12</b> L11 Diffusion L12 Multimodala system <b>13-15</b> Handledning| <b>9:15-12</b> Handledning <b>13-15</b> Handledning |
-| 5 | <b>9:15-12</b> L13 Text-to-image <b>13-15</b> Demo | <b>9:15-15</b> Redovisning  | Deadline laboration och projektinlämning |
+| v48 | L1 PyTorch basics (Kap 9-10) | L2 Text-processing, LLMs (rep. ML kurs) | - |
+| v49 | L4 Training Neural Networks (Kap 11)| L5 Reinforcement Learning (Kap 19, labb 1) | L3 Multimodals (Kap 16, 18), Unsloth Demo|
+| v50 | L6 Agentic systems | L7 RNNs to Transformers (Kap13-15) | Agentic demo, discussion |
+| v51 | L8 Autoencoders (Kap 18)| L9 Decision-models, "System One" | handledning/labb|
+| v1 | L10 GANs, GenAI (Kap 18)| L11 Optimizing LLMs (Kap 17) | deadline Labb 1 |
+| v2 | L12 Audio, Text-to-speech | L13 EC, NEAT, Genetic algorithms | ComfyUI demo |
+| v3 | L14 MCP, Agentic control | L15 PINN, scientific ML | handledning |
+| v4 | MoonLander turnering | Sammanfattning | deadline projekt |
