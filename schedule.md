@@ -9,4 +9,4 @@
 | v1 | L10 GANs, GenAI (Kap 18)| L11 Optimizing LLMs (Kap 17) | deadline Labb 1 |
 | v2 | L12 Audio, Text-to-speech | L13 EC, NEAT, Genetic algorithms | ComfyUI demo |
 | v3 | L14 MCP, Agentic control | L15 PINN, scientific ML | handledning |
-| v4 | MoonLander turnering | Sammanfattning | deadline projekt |
+| v4 | L16 Biogical NNs / Brains, MoonLander turnering | Sammanfattning | deadline projekt |
